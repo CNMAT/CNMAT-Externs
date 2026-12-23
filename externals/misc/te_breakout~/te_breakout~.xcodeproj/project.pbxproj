@@ -193,6 +193,7 @@
 				HEADER_SEARCH_PATHS = (
 					"$(SRCROOT)/../../../../max-sdk-base/c74support/max-includes",
 					"$(SRCROOT)/../../../../max-sdk-base/c74support/msp-includes",
+					"$(SRCROOT)/../../../../libo",
 				);
 				INFOPLIST_FILE = Info.plist;
 				INSTALL_PATH = "/../../../sysbuild/$(CONFIGURATION)/Cycling '74/externals";
@@ -207,6 +208,7 @@
 				OTHER_LDFLAGS = (
 					"-lmx",
 					"$(C74_SYM_LINKER_FLAGS)",
+					"$(SRCROOT)/../../../../libo/libo.a",
 				);
 				OTHER_REZFLAGS = "";
 				PRELINK_LIBS = "";
